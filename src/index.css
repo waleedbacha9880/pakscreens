@@ -1,0 +1,56 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: #F6F4EF;
+  --surface: #FFFFFF;
+  --surface-hi: #F0EDE5;
+  --hairline: rgba(10,12,16,0.10);
+  --gold-line: rgba(124,94,45,0.35);
+  --gold: #8A6A34;
+  --gold-soft: #C9A961;
+  --gold-deep: #6E5427;
+  --emerald: #1F8F6B;
+  --ice: #2F6FE0;
+  --danger: #C8324A;
+  --text-primary: #14161C;
+  --text-muted: #55596A;
+  --text-faint: #8A8E99;
+  --overlay-bg: rgba(255,255,255,0.72);
+  --header-bg: rgba(246,244,239,0.78);
+  --gold-glow: rgba(124,94,45,0.10);
+  --gold-shadow: 0 0 20px rgba(124,94,45,0.25);
+  color-scheme: light;
+}
+
+.dark {
+  --bg: #0A0C10;
+  --surface: #13161D;
+  --surface-hi: #1B1F29;
+  --hairline: rgba(255,255,255,0.08);
+  --gold-line: rgba(201,169,97,0.35);
+  --gold: #C9A961;
+  --gold-soft: #E8CE9A;
+  --gold-deep: #9C7A3D;
+  --emerald: #2FA37B;
+  --ice: #6FA8FF;
+  --danger: #E0455B;
+  --text-primary: #F5F4F1;
+  --text-muted: #9296A3;
+  --text-faint: #5B5F6B;
+  --overlay-bg: rgba(10,12,16,0.55);
+  --header-bg: rgba(10,12,16,0.75);
+  --gold-glow: rgba(201,169,97,0.16);
+  --gold-shadow: 0 0 24px rgba(201,169,97,0.35);
+  color-scheme: dark;
+}
+
+html, body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text-primary);
+  transition: background 0.25s ease, color 0.25s ease;
+}
+
+::selection { background: rgba(201,169,97,0.35); }
